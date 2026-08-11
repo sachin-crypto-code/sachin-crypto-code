@@ -1,21 +1,21 @@
 👋 Hi, I'm Sachin Karthik
 B.Tech Data Science Student | Aspiring Software Developer
-💻 Languages
+Languages
 C
 Python
 Java
 SQL
-📚 Currently Learning
+Currently Learning
 Java
 DBMS
 Data Structures & Algorithms
 Git & GitHub
-🧪 Practice Repositories
-☕ Java Practiced Programs
-🗄️ SQL Commands Practice
-🐍 Python Practice
-🌳 DSA Practice
-🎯 Current Focus
+Practice Repositories
+Java Practiced Programs
+SQL Commands Practice
+ Python Practice
+DSA Practice
+Current Focus
 Programming fundamentals
 Problem solving
 Data Structures & Algorithms
